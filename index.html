@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Aaron Thung — Computer Science student at UC San Diego. Portfolio featuring software engineering experience, full-stack projects, and technical skills."
+  />
+  <title>Aaron Thung | Computer Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Aaron Thung Home">
+        <span class="brand-mark" aria-hidden="true">AT</span>
+        <span class="brand-name">Aaron Thung</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (White background, bold dark green & black typography) -->
+    <section id="top" class="hero section-white">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            CS @ UC San Diego &middot; Class of 2028
+          </div>
+
+          <h1 class="hero-title">
+            Building reliable backends, data pipelines, and full-stack software.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Aaron Thung</strong>, a Computer Science student (Math minor, 3.6 GPA)
+            at the University of California San Diego. I enjoy working across observability
+            systems, time-series databases, REST APIs, and AI-powered web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a
+              href="https://github.com/AaronThung46"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/aaron-thung"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Bold Dark Green Summary Card -->
+        <aside class="hero-card" aria-label="Quick profile overview">
+          <p class="hero-card-eyebrow">AT A GLANCE</p>
+          <dl class="fact-list">
+            <div class="fact-item">
+              <dt>University</dt>
+              <dd>UC San Diego (B.S. CS, Math Minor)</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Experience</dt>
+              <dd>Engineering Intern @ Join Digital Inc.</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Awards</dt>
+              <dd>DiamondHacks &amp; Class Project Winner</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Core Stack</dt>
+              <dd>Python, TypeScript, React, PostgreSQL, Docker</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience Section (Big Bold Dark Green Section) -->
+    <section id="experience" class="section-dark-green">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <p class="section-kicker">EXPERIENCE</p>
+          <h2 class="section-title">Industry &amp; Systems Work</h2>
+          <p class="section-lead">
+            Hands-on engineering experience scaling observability, time-series ETL pipelines,
+            and production alerting reliability.
+          </p>
+        </div>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <div>
+              <h3 class="exp-role">Engineering Intern</h3>
+              <p class="exp-company">Join Digital Inc. &middot; Campbell, CA</p>
+            </div>
+            <span class="exp-dates">July 2026 &ndash; Sep 2026</span>
+          </div>
+
+          <!-- Highlight Metrics -->
+          <div class="metrics-row" aria-label="Key impact metrics">
+            <div class="metric-box">
+              <span class="metric-value">685K+</span>
+              <span class="metric-label">Raw pings/hr stress-tested</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">1,940+</span>
+              <span class="metric-label">Unique devices validated</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">P1 / P2</span>
+              <span class="metric-label">End-to-end alert telemetry</span>
+            </div>
+          </div>
+
+          <ul class="exp-bullets">
+            <li>
+              <strong>Observability &amp; Dashboard Migration:</strong> Built comprehensive Grafana
+              dashboards tracking end-to-end telemetry—from raw ingestion to active P1/P2 alerts—and
+              ported legacy InfluxDB Flux queries to optimized TimescaleDB SQL for real-time
+              time-series monitoring and system profiling.
+            </li>
+            <li>
+              <strong>ETL Pipeline Testing &amp; Validation:</strong> Validated and stress-tested
+              TimescaleDB ETL aggregation pipelines processing 685K+ raw pings/hour across 1,940+
+              unique devices, ensuring data integrity from raw tables (<code>ping_ping</code>) to
+              alert-ready schemas and query parity with legacy systems.
+            </li>
+            <li>
+              <strong>Alerting Bug Fixes &amp; API Throttling:</strong> Refactored alerting state
+              logic to eliminate duplicate incident triggers and engineered a Python middleware
+              bridge with rate-limiting controls to prevent Slack and PagerDuty API throttling during
+              high-volume alert spikes.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section (White background, green & black cards) -->
+    <section id="projects" class="section-white">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">PROJECTS</p>
+          <h2 class="section-title">Selected Builds</h2>
+          <p class="section-lead">
+            Full-stack apps, AI orchestration backends, and data ingestion pipelines—including two
+            award-winning builds.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-meta">
+              <span class="award-badge">Class Project Winner</span>
+              <span class="project-date">April &ndash; June 2026</span>
+            </div>
+            <h3 class="project-title">Agile Flow Issues Tracker</h3>
+            <p class="project-desc">
+              Full-stack project tracking platform featuring automated GitHub issue synchronization
+              and visual team workflows.
+            </p>
+            <ul class="project-bullets">
+              <li>
+                Designed a custom slot-allocation algorithm for a 3-view calendar (Month, Week,
+                Timeline) preserving multi-day continuity and handling overflow for 3+ concurrent items.
+              </li>
+              <li>
+                Integrated the GitHub REST API to pull repository issues into a visual timeline,
+                cutting manual team status reporting by 100%.
+              </li>
+              <li>
+                Authored 5+ PostgreSQL Row Level Security (RLS) policies via Supabase to isolate
+                private user events and enforce team-based access control.
+              </li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Supabase</li>
+                <li>PostgreSQL RLS</li>
+                <li>GitHub API</li>
+                <li>Playwright</li>
+              </ul>
+              <!-- Update href below with the specific repo URL when ready -->
+              <a
+                href="https://github.com/AaronThung46?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-meta">
+              <span class="award-badge">Best Beginner Hack &middot; DiamondHacks</span>
+              <span class="project-date">April 2026</span>
+            </div>
+            <h3 class="project-title">QuizStream</h3>
+            <p class="project-desc">
+              AI learning platform built at ACM UCSD's DiamondHacks that transforms video content
+              into interactive assessment modules.
+            </p>
+            <ul class="project-bullets">
+              <li>
+                Integrated Google Gemini and TwelveLabs APIs for deep semantic video analysis,
+                generating timestamp-synced quizzes and interactive transcripts.
+              </li>
+              <li>
+                Engineered a scalable Node.js and Express backend to handle AI orchestration and
+                complex media uploads.
+              </li>
+              <li>
+                Validated end-to-end reliability and API behavior with Vitest and Playwright.
+              </li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Gemini API</li>
+                <li>TwelveLabs</li>
+                <li>Vitest</li>
+              </ul>
+              <a
+                href="https://github.com/AaronThung46?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-meta">
+              <span class="award-badge award-badge-neutral">Data &amp; API Pipeline</span>
+            </div>
+            <h3 class="project-title">Pok&eacute;mon TCG Price Tracker</h3>
+            <p class="project-desc">
+              Multi-currency market tracker and REST API monitoring historical card prices and
+              volatility across 100+ sets.
+            </p>
+            <ul class="project-bullets">
+              <li>
+                Built a chunked ingestion pipeline with the TCGdex REST API processing 200 updates
+                per request to bypass timeout limits across thousands of cards.
+              </li>
+              <li>
+                Designed a PostgreSQL time-series schema with Flask-SQLAlchemy and integrated Chart.js
+                for 7-day and 30-day market volatility charts.
+              </li>
+              <li>
+                Developed a 10+ endpoint REST API supporting pagination, <code>ILike</code> filtering,
+                and custom watchlists, cutting frontend data load by 40%.
+              </li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>PostgreSQL</li>
+                <li>SQLAlchemy</li>
+                <li>JavaScript</li>
+                <li>Chart.js</li>
+              </ul>
+              <a
+                href="https://github.com/AaronThung46?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Technical Skills Section (White background with green & black accents) -->
+    <section id="education" class="section-white section-bordered">
+      <div class="container two-col-grid">
+        <!-- Education Column -->
+        <div>
+          <div class="section-header">
+            <p class="section-kicker">EDUCATION</p>
+            <h2 class="section-title">Academic Background</h2>
+          </div>
+
+          <div class="edu-stack">
+            <article class="edu-card">
+              <div class="edu-header">
+                <h3>University of California San Diego</h3>
+                <span class="edu-date">Sep. 2025 &ndash; Expected Mar. 2028</span>
+              </div>
+              <p class="edu-location">La Jolla, CA</p>
+              <p class="edu-degree">
+                B.S. in Computer Science, Minor in Mathematics &middot; <strong>GPA: 3.6 / 4.0</strong>
+              </p>
+              <p class="edu-coursework-label">Relevant Coursework</p>
+              <ul class="tag-list">
+                <li>Data Structures &amp; Algorithms</li>
+                <li>Software Engineering</li>
+                <li>AI: Search &amp; Reasoning</li>
+              </ul>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-header">
+                <h3>Diablo Valley College</h3>
+                <span class="edu-date">Aug. 2023 &ndash; May 2025</span>
+              </div>
+              <p class="edu-location">Pleasant Hill, CA</p>
+              <p class="edu-degree">Associate&rsquo;s in Computer Science</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Technical Skills Column -->
+        <div id="skills">
+          <div class="section-header">
+            <p class="section-kicker">TECHNICAL SKILLS</p>
+            <h2 class="section-title">Toolbox</h2>
+          </div>
+
+          <div class="skills-card">
+            <div class="skill-group">
+              <h3>Languages</h3>
+              <ul class="skill-pills">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Java</li>
+                <li>C / C++</li>
+                <li>C#</li>
+                <li>SQL (PostgreSQL, TimescaleDB)</li>
+                <li>Flux</li>
+                <li>HTML / CSS</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Frameworks</h3>
+              <ul class="skill-pills">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Flask</li>
+                <li>Vite</li>
+                <li>Tailwind CSS</li>
+                <li>Supabase</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Developer Tools</h3>
+              <ul class="skill-pills skill-pills-dark">
+                <li>Git / GitHub</li>
+                <li>GitHub Actions (CI/CD)</li>
+                <li>Grafana</li>
+                <li>Docker</li>
+                <li>Playwright</li>
+                <li>Vitest</li>
+                <li>VS Code</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Libraries</h3>
+              <ul class="skill-pills">
+                <li>SQLAlchemy</li>
+                <li>Chart.js</li>
+                <li>TanStack Query</li>
+                <li>pandas</li>
+                <li>NumPy</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer Section (Big Bold Dark Green Section) -->
+    <section id="contact" class="section-dark-green contact-section">
+      <div class="container contact-inner">
+        <div>
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2 class="section-title">Let&rsquo;s build something together.</h2>
+          <p class="section-lead">
+            I&rsquo;m always happy to chat about software engineering internships, backend systems,
+            or project collaborations.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:44ront@gmail.com" class="btn btn-white">Email Me</a>
+          <button type="button" class="btn btn-outline-light" id="copy-email-btn">
+            Copy 44ront@gmail.com
+          </button>
+          <a
+            href="https://linkedin.com/in/aaron-thung"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-light"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/AaronThung46"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-light"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>&copy; <span id="year"></span> Aaron Thung</p>
+          <a href="#top" class="back-to-top">Back to top &uarr;</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
